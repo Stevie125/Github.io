@@ -1,0 +1,17 @@
+body {
+    font-family: system-ui, sans-serif;
+    padding: 24px;
+    color: white
+    
+}
+
+#greeting {
+    color: black
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+}
